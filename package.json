@@ -1,5 +1,5 @@
 {
-  "name": "golutra-mcp",
+  "name": "@iflow-mcp/golutra_golutra-mcp",
   "version": "0.1.2",
   "description": "Model Context Protocol server for Golutra via golutra-cli.",
   "type": "module",
@@ -16,7 +16,7 @@
     "url": "https://github.com/golutra/golutra-mcp/issues"
   },
   "bin": {
-    "golutra-mcp": "dist/index.js"
+    "iflow-mcp-golutra-golutra-mcp": "dist/index.js"
   },
   "exports": {
     ".": "./dist/index.js"
